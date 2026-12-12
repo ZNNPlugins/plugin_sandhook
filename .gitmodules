@@ -1,0 +1,3 @@
+[submodule "src/external/sandhook"]
+	path = src/external/sandhook
+	url = https://github.com/asLody/SandHook.git

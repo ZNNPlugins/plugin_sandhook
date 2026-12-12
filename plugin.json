@@ -1,0 +1,13 @@
+{
+  "id": "sandhook",
+  "name": "SandHook",
+  "abis": [
+    "arm64-v8a",
+    "armeabi-v7a",
+    "armeabi"
+  ],
+  "kinds": [
+    "inline"
+  ],
+  "backendAbi": 4
+}
